@@ -7,7 +7,7 @@ const About: React.FC = () => {
       <div className="max-w-about-content leading-[1.5] font-gt-america-thin">
         <p className="mb-5 text-base text-black">Hi, I&apos;m Mattia!</p>
         <p className="mb-5 text-base text-black">
-          I run a <span className="font-gt-america-regular font-normal antialiased">private markets</span> firm in between San Francisco and New York, investing and structuring transactions in early to late stage companies. (<a href="https://astori.vc?utm_source=mattiaastori.com" target="_blank" rel="noopener noreferrer" className="invisible-link">astori.vc</a>)
+          I run an <span className="font-gt-america-regular font-normal antialiased">investment firm</span> between San Francisco and New York (<a href="https://astori.vc?utm_source=mattiaastori.com" target="_blank" rel="noopener noreferrer" className="invisible-link">astori.vc</a>) and lead US investments at a Geneva-based growth fund (<a href="https://gianocapital.com?utm_source=mattiaastori.com" target="_blank" rel="noopener noreferrer" className="invisible-link">gianocapital.com</a>)
         </p>
         <p className="mb-5 text-base text-black">
           For fun, I document the world&apos;s most <span className="font-gt-america-regular font-normal antialiased">extreme</span> rituals, from fist fights in Bolivia to spirit mediums in Thailand. Stories that deserve to be told, way outside of our city bubbles. (<a href="https://sacratos.com?utm_source=mattiaastori.com" target="_blank" rel="noopener noreferrer" className="invisible-link">sacratos.com</a>)
