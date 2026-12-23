@@ -361,7 +361,7 @@ export const stories: Story[] = [
     sections: [
       {
         type: 'text',
-        content: `Era sabato sera e sopra le nostre teste pendevano i castelletti, ghirlande di filo di ferro tese da un lato all'altro della strada, cariche di cilindri grigi legati a intervalli regolari. La carta dei giornali vecchi avvolgeva ogni carica. A guardarle da sotto, controluce contro i lampioni, facevano pensare a una festa di paese, ma quella carta secca e l'odore di zolfo dicevano altro.`
+        content: `Era sabato sera e sopra le nostre teste pendevano i castelletti, ghirlande di filo di ferro tese da un lato all'altro della strada, cariche di cilindri grigi legati a intervalli regolari. Ogni carica era avvolta nella carta dei giornali vecchi. A guardarle da sotto, controluce contro i lampioni, sembrava una festa di paese, ma quella carta secca e l'odore di zolfo dicevano altro.`
       },
       {
         type: 'image-full',
@@ -372,7 +372,7 @@ export const stories: Story[] = [
       },
       {
         type: 'text',
-        content: `Bruno mi teneva per il braccio destro. Alto, robusto, i capelli scuri mossi e pettinati all'indietro, un trench beige sopra la camicia. Pantaloni da abito, scarpe lucide. Niente che suggerisse che di lì a trenta secondi avremmo corso in mezzo a esplosioni a mezz'aria. Aveva l'espressione calma di chi ha già fatto quella cosa molte volte e adesso deve solo accompagnare qualcun altro a farla per la prima volta.`
+        content: `Bruno mi teneva per il braccio destro. Alto, robusto, i capelli scuri mossi e pettinati all'indietro, un trench beige sopra la camicia. Pantaloni da abito, scarpe lucide. Niente lasciava pensare che di lì a trenta secondi saremmo corsi in mezzo a esplosioni a mezz'aria. Aveva l'espressione calma di chi ha già fatto quella cosa molte volte e adesso deve solo accompagnare qualcun altro a farla per la prima volta.`
       },
       {
         type: 'text',
